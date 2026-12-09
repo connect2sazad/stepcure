@@ -1,0 +1,17 @@
+.git
+.env
+.env.*
+!.env.example
+config/config.php
+config/*.sql
+config/client_secret_*
+db
+uploads
+system_generated
+composer/vendor
+tests
+*.log
+error_log
+*.zip
+.codex
+.agents

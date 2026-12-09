@@ -1,4 +1,9 @@
 error_log
+.env
+.env.*
+!.env.example
+*-backup.sql
+existing-stepcure.sql
 system_generated/*
 uploads/*
 

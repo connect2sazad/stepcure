@@ -1,5 +1,7 @@
 # StepCure
 
+Docker deployment: see [DOCKER.md](DOCKER.md) for setup, database initialization, backups and migration.
+
 Official Website for StepCure. Stepcure Healthcare offers customized care for all ages with conditions like diabetic foot, flat feet, clubfoot (CTEV), high arches, and foot deformities. Services include aesthetic footwear, insoles, orthotics, splints, and cosmetic foot restoration with advanced scanning technology.
 
 
